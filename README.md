@@ -1,6 +1,6 @@
 # Privacy-Policy-Chinese-Checkers
 Privacy Policy
-Last Updated: 19/03/2026
+Last Updated: 28/11/2026
 
 I built the Chinese Checkers app as a Free app. This SERVICE is provided by Arun Karthick Sundaramurthi at no cost and is intended for use as is.
 
